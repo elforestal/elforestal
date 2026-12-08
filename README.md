@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Edith Forestal 👋<br/>🧠 Focused on Cloud and AI security, threat detection, security automation, and vulnerability management.</h1>
+<h1 align="center">Hi, I'm Edith Forestal 👋<br/>🧠 Focused on Cloud & AI Security, Agentic AI, Automation, and Forward Deployed AI Engineering.</h1>
 
 [![CISSP](https://img.shields.io/badge/CISSP-A100FF?style=for-the-badge&logoColor=white)](https://www.credly.com/badges/81df1d7e-8e81-41f2-b986-471d676b7705/)
 [![CISM](https://img.shields.io/badge/CISM-1F6FEB?style=for-the-badge&logoColor=white)](https://www.credly.com/badges/361db8c4-13ed-4e0c-a698-0f892ce312b4)
@@ -9,21 +9,20 @@
 [![SC--200](https://img.shields.io/badge/SC--200-005A9E?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://learn.microsoft.com/en-us/users/elforestal-7594/credentials/527d6a9601adfb33)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/forestal)
 
-Security engineer working across enterprise identity, endpoint, and hypervisor 
-environments — now building security *into* cloud infrastructure rather than 
-monitoring it after the fact.
+Building at the intersection of cloud security, artificial intelligence, and intelligent automation, with a focus on developing secure, practical AI solutions for real-world environments.
+<br>
 
-My focus is least-privilege access control, encryption key governance, and 
-secure-by-default infrastructure as code. Enterprise depth in Microsoft Sentinel, 
-Entra ID, Intune, and ESXi/vCenter, with compliance experience across PCI DSS, 
-GLBA, and ISO 27001 in regulated financial environments.
+My background spans enterprise identity, endpoint security, virtualization, and cloud infrastructure. I bring hands-on experience with Microsoft Sentinel, Entra ID, Intune, and VMware ESXi/vCenter, along with security and compliance practices across PCI DSS, GLBA, and ISO 27001 in regulated financial environments.
+<br>
 
-I also design and operate production AI security tooling — serverless inference at 
-the edge, schema-constrained model output, and a published threat model covering 
-what it does and doesn't yet defend against.
+My work is expanding into Agentic AI Engineering, AI-driven automation, and Forward Deployed AI Engineering, with an emphasis on building intelligent applications, integrating AI into operational workflows, and delivering solutions that address real business challenges.
+<br>
 
-🚀 Every project below includes the architecture, the security reasoning, and what 
-I'd do differently at scale.
+My projects explore secure cloud architecture, AI-powered security tooling, autonomous agents, and modern application development using technologies such as React, TypeScript, Google Gemini AI, Python, and serverless infrastructure.
+<br>
+
+🚀 Each project highlights practical implementation, technical architecture, security considerations, and opportunities for improvement and scalability.
+
 
 ## 🛡️ Security, Cloud & Agentic AI Engineer Projects
 
